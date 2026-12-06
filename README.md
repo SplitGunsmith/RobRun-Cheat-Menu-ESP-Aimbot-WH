@@ -75,7 +75,7 @@ cheat for Rob Run featuring aimbot, ESP, radar, and customizable UI. Supports al
 - **No spread** – Complete spread removal
 
 ### **🎮 Camera**
-- **Freecam** (hotkey F9) – WASD + Space/Ctrl/Shift movement
+- **Freecam** (hotkey F9) – W-A-S-D + Space/Ctrl/Shift movement
 - **Custom FOV** – 40°–140°
 - **Zoom** (hotkey Z) – 5°–55° FOV
 
@@ -83,7 +83,7 @@ cheat for Rob Run featuring aimbot, ESP, radar, and customizable UI. Supports al
 - **Configs**: Save, load, rename, delete profiles
 - **UI**: Scaling (60–120%), themes (Focus blue, Ice blue, Violet, Mint, Rose, Amber, Custom)
 - **Languages**: English, Russian, Chinese
-- **Hotkeys**: Menu (Insert), unload, loot switch (F8)
+- **Hotkeys**: Menu (Insert), unload, loot switch ( F8 )
 
 ---
 ## 📥 **How To Download**
